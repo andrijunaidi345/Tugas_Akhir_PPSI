@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Design System Tokens — Monitoring Infrastruktur Kabupaten Lampung Selatan
+   Mengacu pada SKILL.md Bagian 4 (Palet warna, Tipografi, Layout, Elevation, Motion)
+   ========================================================================== */
+
+:root {
+  /* Palet Warna Utama */
+  --color-primary: #1E3A8A;
+  --color-primary-hover: #172E6E;
+  --color-primary-container: #DBEAFE;
+
+  --color-secondary: #0D9488;
+  --color-secondary-strong: #0F766E;
+  --color-secondary-container: #CCFBF1;
+
+  --color-accent: #F59E0B;
+  --color-accent-hover: #D97706;
+
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-container: #F1F5F9;
+  --color-surface-high: #E2E8F0;
+
+  --color-text-primary: #0F172A;
+  --color-text-secondary: #64748B;
+
+  --color-outline: #E2E8F0;
+  --color-outline-strong: #CBD5E1;
+
+  --color-error: #B91C1C;
+  --color-error-container: #FEE2E2;
+
+  /* Warna Status (Latar + Teks) */
+  --status-pending-bg: #FEF3C7;
+  --status-pending-fg: #92400E;
+
+  --status-info-bg: #FFEDD5;
+  --status-info-fg: #9A3412;
+
+  --status-verified-bg: #DBEAFE;
+  --status-verified-fg: #1E40AF;
+
+  --status-rejected-bg: #FEE2E2;
+  --status-rejected-fg: #991B1B;
+
+  --status-scheduled-bg: #F3E8FF;
+  --status-scheduled-fg: #6B21A8;
+
+  --status-progress-bg: #CFFAFE;
+  --status-progress-fg: #155E75;
+
+  --status-done-bg: #DCFCE7;
+  --status-done-fg: #166534;
+
+  --status-closed-bg: #F1F5F9;
+  --status-closed-fg: #334155;
+
+  /* Warna Kategori Infrastruktur */
+  --cat-jalan: #DC2626;
+  --cat-jembatan: #7C3AED;
+  --cat-drainase: #0284C7;
+  --cat-penerangan: #D97706;
+  --cat-fasum: #0D9488;
+  --cat-lainnya: #475569;
+
+  /* Tipografi */
+  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Skala Jarak */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-18: 72px;
+
+  /* Layout */
+  --container-max: 1280px;
+  --sidebar-width: 268px;
+  --topbar-height: 64px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  /* Elevation / Bayangan */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.07), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 10px 18px -4px rgba(15, 23, 42, 0.1), 0 4px 6px -2px rgba(15, 23, 42, 0.05);
+  --shadow-modal: 0 20px 32px -8px rgba(15, 23, 42, 0.22), 0 8px 16px -4px rgba(15, 23, 42, 0.1);
+
+  /* Motion */
+  --transition-fast: 150ms ease-out;
+  --transition-modal-in: 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-modal-out: 150ms ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
